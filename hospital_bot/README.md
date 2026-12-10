@@ -12,12 +12,13 @@ The admin and doctor bots from `hospital_bot.ipynb`, in a small Flask app you ca
 
 ## Run it
 
-1. Run `hospital_bot.ipynb` **once**: it fills the Pinecone index `hospital-bot` that this app searches.
-2. Check `llms/.env` has `OPENAI_API_KEY` and `PINECONE_API_KEY`.
+First do the setup steps in the main `README.md` (packages, `.env`, unzip the data). Then:
+
+1. Run `../hospital_bot.ipynb` **once**: it fills the Pinecone index `hospital-bot` that this app searches.
+2. Check `../.env` (the `.env` in the main folder) has `OPENAI_API_KEY` and `PINECONE_API_KEY`.
 3. From this folder:
 
 ```bash
-pip install flask        # plus the notebook's packages (../requirements.txt)
 python app.py
 ```
 
@@ -48,7 +49,7 @@ python app.py
 ## Optional: see every step in LangSmith
 
 LangSmith (smith.langchain.com) records each question: the prompts sent to the model, every tool call with its
-arguments and returned data, tokens, cost and time. **No code is needed**: add these lines to `llms/.env` and restart:
+arguments and returned data, tokens, cost and time. **No code is needed**: add these lines to `../.env` and restart:
 
 ```
 LANGSMITH_TRACING=true

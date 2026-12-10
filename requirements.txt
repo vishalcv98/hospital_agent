@@ -8,3 +8,9 @@ langchain
 langchain-openai
 requests
 flask
+groq
+pillow
+tiktoken
+mutagen
+pytest
+jupyter

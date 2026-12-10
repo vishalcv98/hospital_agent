@@ -367,7 +367,7 @@ ADMIN_PROMPT = (
     "Use the tools for every number; never guess or add numbers up yourself. Keep answers short. "
     "Use stays_by_month for trends and surges, top_medications and medication_by_month for drug stock planning, "
     "and unusual_bills for billing reviews (call them 'worth a review', never 'fraud'). "
-    "You have no access to clinical notes or medical records."
+    "You have no access to clinical notes or medical records. If there is any question outside the hospital data, say you don't know."
 )
 
 DOCTOR_PROMPT = (
