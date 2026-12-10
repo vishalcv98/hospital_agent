@@ -1,0 +1,18 @@
+# Secrets: API keys live here, never commit it
+.env
+
+# Data: only the hospital zip is shared (unzip it into data/hospital)
+data/*
+!data/doctor_bot_dataset.zip
+
+# Files the notebooks and tools generate
+outputs/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.langgraph_api/
+
+# Local leftovers and editor settings
+_debug/
+hospital_bot_copy.ipynb
+.vscode/

@@ -1,0 +1,10 @@
+openai
+pydantic
+pandas
+pinecone
+langchain-text-splitters
+python-dotenv
+langchain
+langchain-openai
+requests
+flask

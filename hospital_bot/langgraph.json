@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "admin_bot": "./studio.py:admin_bot",
+    "doctor_bot": "./studio.py:doctor_bot"
+  },
+  "env": "../.env"
+}
