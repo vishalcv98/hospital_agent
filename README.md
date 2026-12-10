@@ -35,8 +35,8 @@ You need **Python 3.10 or newer** and these accounts:
 ### 1. Download the code
 
 ```bash
-git clone https://github.com/vishalcv98/llm-teaching-notebooks.git
-cd llm-teaching-notebooks
+git clone https://github.com/vishalcv98/hospital_agent.git
+cd hospital_agent
 ```
 
 ### 2. Create a virtual environment and install the packages
