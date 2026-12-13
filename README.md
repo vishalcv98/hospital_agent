@@ -11,6 +11,11 @@ Short, runnable notebooks for learners, ending in a hospital chatbot app (LangCh
 | `function_calling_langchain.ipynb` | The same two tools (average and profile lookup), but LangChain writes the schemas and runs the tool loop for us |
 | `pinecone_rag_basics.ipynb` | Uploads every innings description into a Pinecone index, searches it by meaning, builds a simple RAG, and compares whole descriptions with LangChain chunks |
 | `hospital_bot.ipynb` | Two hospital chatbots (admin and doctor) with LangChain + Pinecone: RAG, pandas tools, evaluation, memory and reranking |
+| `distillation_basics.ipynb` | Distillation: gpt-4o teaches a tiny local model to route hospital questions (admin or doctor), compared on accuracy, speed and cost |
+| `distillation_generative_colab.ipynb` | Generative distillation (open in **Google Colab**, T4 GPU): gpt-4o writes 40 patient answers, and a small open model (Qwen2.5-0.5B) is trained on them until it answers the same way without instructions; student vs teacher on quality, speed and cost |
+| `lora_finetuning_colab.ipynb` | LoRA fine-tuning (open in **Google Colab**, T4 GPU): teaches a small open model (Qwen2.5-0.5B) our hospital answer format by training under 1% of its weights, then saves and reloads the 18 MB adapter |
+| `prompt_caching.ipynb` | Prompt caching with the hospital doctor directory as a long, fixed prompt: what gets cached, what it saves, what breaks the cache, and the trade-offs |
+| `batch_api.ipynb` | The Batch API: 20 discharge summaries turned into handover notes in one batch at half price, compared with sending them one by one, and when (not) to use it |
 | `hospital_bot/` | The same two bots as a Flask web app, plus LangSmith evaluation, speed tests and LangGraph Studio (see `hospital_bot/README.md`) |
 
 Suggested order: 11, 12, Pydantic, function calling (by hand, then with LangChain), Pinecone, then the hospital bot

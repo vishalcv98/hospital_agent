@@ -11,6 +11,10 @@ __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
 .langgraph_api/
+discharge_batch.jsonl
+lora_output/
+hospital_style_lora/
+student_output/
 
 # Virtual environment
 .venv/
