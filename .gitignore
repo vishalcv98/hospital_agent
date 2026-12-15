@@ -16,6 +16,9 @@ lora_output/
 hospital_style_lora/
 student_output/
 
+# The class quiz: kept private because it contains the answers
+quiz/
+
 # Virtual environment
 .venv/
 
