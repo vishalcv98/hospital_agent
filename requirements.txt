@@ -6,6 +6,8 @@ langchain-text-splitters
 python-dotenv
 langchain
 langchain-openai
+langchain-community
+faiss-cpu
 requests
 flask
 groq

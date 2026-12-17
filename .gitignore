@@ -15,6 +15,7 @@ discharge_batch.jsonl
 lora_output/
 hospital_style_lora/
 student_output/
+kohli_faiss/
 
 # The class quiz: kept private because it contains the answers
 quiz/
