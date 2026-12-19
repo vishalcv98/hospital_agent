@@ -16,6 +16,8 @@ lora_output/
 hospital_style_lora/
 student_output/
 kohli_faiss/
+answers.db
+answers_faiss/
 
 # The class quiz: kept private because it contains the answers
 quiz/
